@@ -34,3 +34,7 @@ key
 _ตัวอย่างข้อมูล_
 
 <pre>key: { 'AABBCC': { id: 'a1' } }</pre>
+
+File ที่เกี่ยวข้อง
+---
+objects/initial.js
