@@ -10,11 +10,12 @@ system
 ข้อมูลระบบต่างๆ ที่สามารถเรียกใช้ API ได้
 
 _ตัวอย่างข้อมูล_
-
-` a1:
+<pre>
+a1:
    { secretKey: 'abc123',
      name: 'System Name',
-     description: 'System Description' }`
+     description: 'System Description' }
+</pre>
 
 origin
 ----
@@ -22,7 +23,9 @@ origin
 
 _ตัวอย่างข้อมูล_
 
-`origin: { 'https://www.allowed-website.com': { id: 'a1' } }`
+<pre>
+origin: { 'https://www.allowed-website.com': { id: 'a1' } }
+</pre>
 
 key
 ----
@@ -30,4 +33,4 @@ key
 
 _ตัวอย่างข้อมูล_
 
-`key: { 'AABBCC': { id: 'a1' } }`
+<pre>key: { 'AABBCC': { id: 'a1' } }</pre>
