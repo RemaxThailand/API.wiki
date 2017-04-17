@@ -1,4 +1,4 @@
-Table of contents
+Power API
 =================
 
   * [Overview](#gh-md-toc)
