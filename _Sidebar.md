@@ -1,8 +1,9 @@
 Power API
 =================
 
-  * [Overview](#gh-md-toc)
-  * [Table of contents](#table-of-contents)
-  * [Installation](#installation)
+  * [ภาพรวมระบบ](#gh-md-toc)
+  * [ตัวแปรหลักในระบบ](#installation)
+    * [Memory](./MemoryParameter)
+    * [Node.js](./NodeJsParameter)
   * [API](#usage)
     * [Member](./Member)
